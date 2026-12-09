@@ -4,4 +4,8 @@ binds {
     Mod+T hotkey-overlay-title="Open a Terminal: kitty" { spawn "kitty"; }
     Mod+A hotkey-overlay-title="Run an Application: dms" { spawn-sh "dms ipc call widget openWith launcherButton all"; }
     Super+Alt+L hotkey-overlay-title="Lock the Screen&Poweroff monitor: dms" { spawn-sh "dms ipc call lock lockAndOutputsOff"; }
+    // Mod+Alt+V hotkey-overlay-title="Open a Clipboard" { spawn-sh "~/.local/bin/cliphist-fuzzel-img"; }
+    Mod+Alt+V hotkey-overlay-title="Open a Clipboard" { spawn-sh "dms ipc call clipboard toggle"; }
+    Mod+Shift+C hotkey-overlay-title="Toggle Windows Floating and Center It" { spawn-sh "niri msg action toggle-window-floating;niri msg action center-column"; }
+	Mod+M hotkey-overlay-title="Open a Magnifier" { spawn-sh "boomer"; }
 }
