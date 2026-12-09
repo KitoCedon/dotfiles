@@ -10,6 +10,11 @@ cursor {
     xcursor-size 32
 }
 
+environment {
+	QT_QPA_PLATFORMTHEME "qt6ct"
+	TERMINAL "kitty"
+}
+
 input {
     // Next sections include libinput settings.
     // Omitting settings disables them, or leaves them at their default values.
