@@ -7,5 +7,5 @@ binds {
     // Mod+Alt+V hotkey-overlay-title="Open a Clipboard" { spawn-sh "~/.local/bin/cliphist-fuzzel-img"; }
     Mod+Alt+V hotkey-overlay-title="Open a Clipboard" { spawn-sh "dms ipc call clipboard toggle"; }
     Mod+Shift+C hotkey-overlay-title="Toggle Windows Floating and Center It" { spawn-sh "niri msg action toggle-window-floating;niri msg action center-column"; }
-	Mod+M hotkey-overlay-title="Open a Magnifier" { spawn-sh "boomer"; }
+    Mod+M hotkey-overlay-title="Open a Magnifier" { spawn-sh "boomer"; }
 }
