@@ -18,6 +18,7 @@ const prependRule = [
   // My Custom
   "DOMAIN-SUFFIX,cedon.org,DIRECT",
   "DOMAIN-SUFFIX,cedon.cn,DIRECT",
+  "DOMAIN,appvp4ieovz8463.h5.xet.pomoho.com,DIRECT",
 
   "DOMAIN-SUFFIX,chatgpt.com,ChatGPT",
   "DOMAIN-SUFFIX,openai.com,ChatGPT",
