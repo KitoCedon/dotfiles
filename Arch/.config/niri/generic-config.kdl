@@ -5,9 +5,9 @@ spawn-at-startup "/usr/bin/kanshi"
 
 // cursor
 cursor {
-    xcursor-theme "Kazamata Neri"
-    // xcursor-theme "Anathema Pink"
-    xcursor-size 32
+	xcursor-theme "Kazamata Neri"
+	// xcursor-theme "Anathema Pink"
+	xcursor-size 32
 }
 
 environment {
