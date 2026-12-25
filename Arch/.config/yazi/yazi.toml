@@ -66,7 +66,7 @@ download = [
 
 # Custom
 shell = [
-	{ run = "$TERMINAL -d %s1", orphan = true, desc = "Open a Shell in this directory" }
+	{ run = "$TERMINAL -d %s1", orphan = true, desc = "Open a Shell in this directory" } # needed export a env `$TERMINAL`
 ]
 
 edit-nvim = [
