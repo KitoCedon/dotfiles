@@ -10,6 +10,15 @@ return {
 	---@type render.md.UserConfig
 	opts = {
 		heading = { position = "inline" },
+		latex = {
+			position = "replace",
+		},
+		anti_conceal = {
+			-- { enabled = false },
+			ignore = {
+				latex = true,
+			},
+		},
 	},
 	lazy = false,
 }
