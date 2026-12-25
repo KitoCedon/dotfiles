@@ -18,7 +18,6 @@ const prependRule = [
   // My Custom
   "DOMAIN-SUFFIX,cedon.org,DIRECT",
   "DOMAIN-SUFFIX,cedon.cn,DIRECT",
-  "DOMAIN,appvp4ieovz8463.h5.xet.pomoho.com,DIRECT",
 
   "DOMAIN-SUFFIX,chatgpt.com,ChatGPT",
   "DOMAIN-SUFFIX,openai.com,ChatGPT",
@@ -26,7 +25,23 @@ const prependRule = [
 
   "DOMAIN-SUFFIX,claude.ai,Claude",
   "DOMAIN-SUFFIX,claude.com,Claude",
-  'DOMAIN-SUFFIX,anthropic.com,Claude',
+  "DOMAIN-SUFFIX,anthropic.com,Claude",
+
+  "DOMAIN,authserver.mojang.com,DIRECT",
+  "DOMAIN,sessionserver.mojang.com,DIRECT",
+  "DOMAIN,api.minecraftservices.com,DIRECT",
+  "DOMAIN,api.mojang.com,DIRECT",
+  "DOMAIN-SUFFIX,mojang.com,DIRECT",
+  "DOMAIN-SUFFIX,minecraft.net,DIRECT",
+  "DOMAIN,user.auth.xboxlive.com,DIRECT",
+  "DOMAIN,auth.xboxlive.com,DIRECT",
+  "DOMAIN,xsts.auth.xboxlive.com,DIRECT",
+  "DOMAIN,login.live.com,DIRECT",
+  "DOMAIN,meta.prismlauncher.org,DIRECT",
+
+  "DOMAIN,appvp4ieovz8463.h5.xet.pomoho.com,DIRECT",
+  "DOMAIN-SUFFIX,pomoho.com,DIRECT",
+  "DOMAIN-SUFFIX,xed.plus,DIRECT",
 
   "PROCESS-PATH,/usr/bin/qbittorrent,DIRECT",
   // "DOMAIN-SUFFIX,steampowered.com,DIRECT",
@@ -195,20 +210,24 @@ const appendProxyGroups = [
     ...groupBaseOption,
     "name": "ChatGPT",
     "type": "select",
-    "proxies": ['🇯🇵|日本-中转 01', '🇯🇵|日本-中转 02', '🇯🇵|日本-IEPL 01', '🇯🇵|日本-IEPL 02', '🇯🇵|日本原生-IEPL 01', '🇯🇵|日本原生-IEPL 02', '🇯🇵|日本原生-中转 01', '🇯🇵|日本原生-中转 02', '🇯🇵|日本原生-直连', '🇺🇸|美国-IEPL 01', '🇺🇸|美国-IEPL 02', '🇺🇸|美国-直连', '🇺🇸|美国-中转 01', '🇺🇸|美国-中转 02'],
+    "include-all": true,
+    "filter": "(日本|美国)",
+    // "proxies": ['🇯🇵|日本-中转 01', '🇯🇵|日本-中转 02', '🇯🇵|日本-IEPL 01', '🇯🇵|日本-IEPL 02', '🇯🇵|日本原生-IEPL 01', '🇯🇵|日本原生-IEPL 02', '🇯🇵|日本原生-中转 01', '🇯🇵|日本原生-中转 02', '🇯🇵|日本原生-直连', '🇺🇸|美国-IEPL 01', '🇺🇸|美国-IEPL 02', '🇺🇸|美国-直连', '🇺🇸|美国-中转 01', '🇺🇸|美国-中转 02'],
     "icon": "https://fastly.jsdelivr.net/gh/clash-verge-rev/clash-verge-rev.github.io@main/docs/assets/icons/chatgpt.svg"
   },
   {
     ...groupBaseOption,
     "name": "Claude",
     "type": "select",
-    "proxies": ['🇯🇵|日本-中转 01', '🇯🇵|日本-中转 02', '🇯🇵|日本-IEPL 01', '🇯🇵|日本-IEPL 02', '🇯🇵|日本原生-IEPL 01', '🇯🇵|日本原生-IEPL 02', '🇯🇵|日本原生-中转 01', '🇯🇵|日本原生-中转 02', '🇯🇵|日本原生-直连', '🇺🇸|美国-IEPL 01', '🇺🇸|美国-IEPL 02', '🇺🇸|美国-直连', '🇺🇸|美国-中转 01', '🇺🇸|美国-中转 02'],
+    "include-all": true,
+    "filter": "(日本|美国)",
+    // "proxies": ['🇯🇵|日本-中转 01', '🇯🇵|日本-中转 02', '🇯🇵|日本-IEPL 01', '🇯🇵|日本-IEPL 02', '🇯🇵|日本原生-IEPL 01', '🇯🇵|日本原生-IEPL 02', '🇯🇵|日本原生-中转 01', '🇯🇵|日本原生-中转 02', '🇯🇵|日本原生-直连', '🇺🇸|美国-IEPL 01', '🇺🇸|美国-IEPL 02', '🇺🇸|美国-直连', '🇺🇸|美国-中转 01', '🇺🇸|美国-中转 02'],
     "icon": "https://fastly.jsdelivr.net/gh/clash-verge-rev/clash-verge-rev.github.io@main/docs/assets/icons/claude.svg"
   },
 ];
 
 function main(config, profileName) {
-  if (profileName == "SakuraCat") {
+  if (profileName == "SakuraCat" || profileName == "Youtu") {
     // 把旧规则合并到新规则后面(也可以用其它合并数组的办法)
     let oldrules = config["rules"];
     // let oldProxyGroups = config["proxy-groups"];
