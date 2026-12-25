@@ -29,6 +29,10 @@ output "eDP-1" {
     position x=0 y=0
 }
 
+// debug {
+//     render-drm-device "/dev/dri/renderD128"
+// }
+
 debug {
-    render-drm-device "/dev/dri/renderD128"
+    render-drm-device "/dev/dri/by-path/pci-0000:02:00.0-render"
 }
